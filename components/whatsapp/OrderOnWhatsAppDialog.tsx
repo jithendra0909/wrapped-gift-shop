@@ -92,7 +92,7 @@ export function OrderOnWhatsAppDialog({ product, open, onOpenChange }: OrderOnWh
             Are you a student or an outside customer?
           </DrawerDescription>
         </DrawerHeader>
-        <div className="px-4">
+        <div className="px-4 overflow-y-auto max-h-[70vh] pb-4">
           <Content />
         </div>
         <DrawerFooter className="pt-2">
